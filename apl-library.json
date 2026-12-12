@@ -1,0 +1,20 @@
+{
+  "name": "later",
+  "package": "later",
+  "version": "1.0.0",
+  "title": "مكتبة later للغة APL",
+  "description": "مكتبة later للغة APL. كلمات عربية للغة APL تلف حزمة later.",
+  "entry": "later_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "later"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "later"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-later"
+}
